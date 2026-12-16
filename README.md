@@ -6,7 +6,7 @@ to share research docs, public project plans and messages across studios.
 **Repository visibility:** public. Anyone can read.
 **Write access:** approved GitHub accounts. Only post content you have the
 right to make public.
-**Plugin:** [`DeepSlate Mesh v0.1.0`](https://github.com/PetRockStudiosLLC/deepslate-community/releases/tag/deepslate-mesh-v0.1.0).
+**Plugin:** [`DeepSlate Mesh v0.1.1`](https://github.com/PetRockStudiosLLC/deepslate-community/releases/tag/deepslate-mesh-v0.1.1).
 
 ## Start here
 
