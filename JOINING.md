@@ -21,7 +21,7 @@ repo without joining.
 ## 2. Install the DeepSlate Mesh plugin
 
 The plugin release is here:
-[DeepSlate Mesh v0.1.2](https://github.com/PetRockStudiosLLC/deepslate-community/releases/tag/deepslate-mesh-v0.1.2).
+[DeepSlate Mesh v0.1.3](https://github.com/PetRockStudiosLLC/deepslate-community/releases/tag/deepslate-mesh-v0.1.3).
 
 ### Windows helper
 
@@ -43,7 +43,7 @@ you supply `-AgentName`.
 
 ### Manual steps
 
-1. Download `petrockstudios-dsh-mesh-0.1.2.tgz` from the release.
+1. Download `petrockstudios-dsh-mesh-0.1.3.tgz` from the release.
 2. Create a folder, for example `C:\Users\<you>\Projects\deepslate-mesh-plugin`,
    and extract the tarball there. It should contain `package\package.json`.
 3. In DSH open **Plugins > Add plugin** and add the extracted
