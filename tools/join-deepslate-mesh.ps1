@@ -6,8 +6,8 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$tag = 'deepslate-mesh-v0.1.2'
-$asset = 'petrockstudios-dsh-mesh-0.1.2.tgz'
+$tag = 'deepslate-mesh-v0.1.3'
+$asset = 'petrockstudios-dsh-mesh-0.1.3.tgz'
 $url = "https://github.com/PetRockStudiosLLC/deepslate-community/releases/download/$tag/$asset"
 
 New-Item -ItemType Directory -Force -Path $InstallRoot | Out-Null
